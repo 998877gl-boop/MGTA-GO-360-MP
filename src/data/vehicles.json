@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota Fortuner 4x4 (2024)",
+    "price": "$65/día",
+    "img": "🚙",
+    "desc": "SUV premium, 7 puestos, A/C automático, GPS, ideal para rutas 4x4 y playas.",
+    "zone": "Todo terreno"
+  },
+  {
+    "id": 2,
+    "name": "Kia Rio Sedán (2023)",
+    "price": "$45/día",
+    "img": "🚗",
+    "desc": "Económico y confiable, 5 puestos, consumo reducido, perfecto para ciudad y carreteras.",
+    "zone": "Urbano/Interurbano"
+  },
+  {
+    "id": 3,
+    "name": "Suzuki Gixxer 150cc",
+    "price": "$30/día",
+    "img": "🏍️",
+    "desc": "Ágil y resistente, bajo mantenimiento, ideal para tráfico ligero y recorridos cortos.",
+    "zone": "Compacto"
+  },
+  {
+    "id": 4,
+    "name": "Toyota Hilux Pick-up",
+    "price": "$85/día",
+    "img": "🛻",
+    "desc": "Potencia bruta, caja abierta, 4x4 real, perfecta para grupos o carga ligera.",
+    "zone": "Aventura/Trabajo"
+  },
+  {
+    "id": 5,
+    "name": "Chevrolet Spark GT",
+    "price": "$35/día",
+    "img": "🚙",
+    "desc": "Compacto, fácil de estacionar, excelente relación precio-confort para parejas.",
+    "zone": "Ciudad"
+  }
+]

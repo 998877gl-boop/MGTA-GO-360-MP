@@ -1,0 +1,13 @@
+node_modules
+dist
+.pnpm-store
+*.log
+.DS_Store
+Thumbs.db
+lighthouse-reports/
+preview/
+shots/
+tools/
+.env
+.vscode/
+.idea/

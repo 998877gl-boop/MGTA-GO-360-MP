@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Tour Gastronómico 'Sabores de Porlamar'",
+    "price": "$45/persona",
+    "img": "🍽️",
+    "desc": "Recorrido por 5 restaurantes locales. Degustación de empanadas, cazón en escabeche y dulces criollos.",
+    "zone": "Porlamar - 4 horas"
+  },
+  {
+    "id": 2,
+    "name": "Ruta Histórica: La Asunción y Pampatar",
+    "price": "$35/persona",
+    "img": "🏛️",
+    "desc": "Visita a la Basílica, Plaza Bolívar, Castillo San Carlos y la Virgen del Valle. Guía experto incluido.",
+    "zone": "Cultural - 3 horas"
+  },
+  {
+    "id": 3,
+    "name": "Cata de Vinos y Tapas en El Yaque",
+    "price": "$60/persona",
+    "img": "🍷",
+    "desc": "Atardecer en el mar con degustación de 4 vinos españoles y tabla de quesos artesanales.",
+    "zone": "El Yaque - 2.5 horas"
+  }
+]

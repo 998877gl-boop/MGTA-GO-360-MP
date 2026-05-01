@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Buceo en Cayo de Agua (Los Frailes)",
+    "price": "$85/persona",
+    "img": "🤿",
+    "desc": "Excursión en lancha rápida a aguas cristalinas. Equipo completo, instructor PADI y almuerzo tipo picnic.",
+    "zone": "Arquipélago Los Frailes"
+  },
+  {
+    "id": 2,
+    "name": "Clase de Kitesurf 'El Yaque Power'",
+    "price": "$55/persona",
+    "img": "🪁",
+    "desc": "Iniciación en la playa más famosa del mundo. Equipo premium, instructor certificado y video de tu avance.",
+    "zone": "Playa El Yaque"
+  },
+  {
+    "id": 3,
+    "name": "Expedición 4x4: La Galera y Parguito",
+    "price": "$90/persona",
+    "img": "🏜️",
+    "desc": "Ruta off-road por playas vírgenes y senderos secretos. Incluye snorkel y hidratación.",
+    "zone": "Costa Este"
+  }
+]

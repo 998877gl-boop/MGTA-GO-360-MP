@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Hotel Costa Azul El Yaque",
+    "price": "$95/noche",
+    "img": "🏨",
+    "desc": "Frente al mar en zona de kitesurf. Piscina, desayuno y WiFi fibra. Ideal deportistas.",
+    "zone": "El Yaque"
+  },
+  {
+    "id": 2,
+    "name": "Posada La Vela (Porlamar Centro)",
+    "price": "$55/noche",
+    "img": "",
+    "desc": "Ubicación céntrica cerca de malls. Habitaciones A/C, TV Cable y estacionamiento vigilado.",
+    "zone": "Porlamar"
+  },
+  {
+    "id": 3,
+    "name": "Eco-Retiro Aguas Termales",
+    "price": "$120/noche",
+    "img": "🌿",
+    "desc": "Conexión con la naturaleza. Acceso privado a aguas termales y senderos ecológicos. Paz total.",
+    "zone": "San Juan Bautista"
+  },
+  {
+    "id": 4,
+    "name": "Apartamentos Playa Parguito",
+    "price": "$70/noche",
+    "img": "🏖️",
+    "desc": "Cocina equipada, terraza con vista al mar. A pasos de la playa más tranquila de la isla.",
+    "zone": "Parguito"
+  },
+  {
+    "id": 5,
+    "name": "Hostal El Faro (Juan Griego)",
+    "price": "$40/noche",
+    "img": "🚩",
+    "desc": "Económico y limpio. Habitaciones compartidas y privadas. Vistas al puerto y fortaleza.",
+    "zone": "Juan Griego"
+  }
+]
